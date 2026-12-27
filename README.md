@@ -9,6 +9,7 @@ Estudante do 2.º ano de Engenharia Informática na Universidade da Madeira. Gos
 | [**Ferro**](https://github.com/rodrigoabreu970/ferro) ([abrir](https://rodrigoabreu970.github.io/ferro/)) | App web de treino e nutrição, com 128 exercícios demonstrados em 3D e os músculos trabalhados em destaque | Com apoio de IA (Claude) | JavaScript, Three.js, Supabase |
 | [**Moreia**](https://github.com/rodrigoabreu970/moreia) ([jogar](https://rodrigoabreu970.github.io/moreia/)) | Jogo de arena para o browser, inspirado no género slither.io | Com apoio de IA (Claude) | JavaScript, Canvas, WebGL |
 | [**Madeira Tourist Guide**](https://github.com/rodrigoabreu970/madeira-tourist-guide) (em desenvolvimento) | Guia web para planear uma viagem à Madeira: roteiros por dia, locais, levadas e transportes, em cinco línguas | Em conjunto com o [Luís Diogo](https://github.com/luisdiogo15) e com apoio de IA (Claude) | JavaScript, HTML, CSS |
+| [**RobRun 4x3**](https://github.com/rodrigoabreu970/robrun-4x3) | Script para Windows que põe o ecrã em 4:3 ao abrir o jogo ROB RUN e repõe a resolução normal ao fechar | Com apoio de IA (Claude) | PowerShell |
 
 ## Projetos da universidade
 
