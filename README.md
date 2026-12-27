@@ -6,6 +6,7 @@ Estudante do 2.º ano de Engenharia Informática na Universidade da Madeira. Gos
 
 | Projeto | O que é | O que fiz | Tecnologias |
 |---|---|---|---|
+| [**Moreia**](https://github.com/rodrigoabreu970/moreia) ([jogar](https://rodrigoabreu970.github.io/moreia/)) | Jogo de arena para o browser, inspirado no género slither.io | Projeto pessoal, desenvolvido com apoio de IA (Claude) | JavaScript, Canvas, WebGL |
 | [**Madeira Tourist Guide**](https://github.com/rodrigoabreu970/madeira-tourist-guide) (em desenvolvimento) | Guia web para planear uma viagem à Madeira: roteiros por dia, locais, levadas e transportes, em cinco línguas | Desenvolvimento em conjunto com o [Luís Diogo](https://github.com/luisdiogo15) | JavaScript, HTML, CSS |
 | **Gestão de clínica pediátrica** (repositório privado) | Aplicação web com base de dados, projeto de grupo de Sistemas de Gestão de Bases de Dados | Gestão de unidades e inserção de valores | PHP, MySQL, Docker |
 | [**SuperEDA**](https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA) | Simulador de supermercado com listas ligadas e árvores de pesquisa binária, projeto de grupo | Leitura dos dados, inicialização, gravação e carregamento do estado | C++ |
