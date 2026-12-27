@@ -1,27 +1,136 @@
-# Olá, sou o Rodrigo Abreu
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cabecalho-escuro.svg">
+  <img src="assets/cabecalho-claro.svg" alt="Rodrigo Abreu" width="100%">
+</picture>
 
-Estudante do 2.º ano de Engenharia Informática na Universidade da Madeira. Gosto de construir produtos web do início ao fim, da base de dados à interface.
+Estudo Engenharia Informática na Universidade da Madeira, onde estou no 2.º ano. Aprendo sobretudo a construir: quando uma ideia me interessa, faço uma versão que as pessoas possam abrir e usar.
+
+Os meus projetos passam por apps web, jogos e pequenas ferramentas. Agora estou a aprofundar 3D no browser, bases de dados e a integração de inteligência artificial em produtos.
+
+[rodrigoabreu970@gmail.com](mailto:rodrigoabreu970@gmail.com) · Madeira, Portugal
 
 ## Projetos pessoais
 
-| Projeto | O que é | Como foi feito | Tecnologias |
-|---|---|---|---|
-| [**Ferro**](https://github.com/rodrigoabreu970/ferro) ([abrir](https://rodrigoabreu970.github.io/ferro/)) | App web de treino e nutrição, com 128 exercícios demonstrados em 3D e os músculos trabalhados em destaque | Com apoio de IA (Claude) | JavaScript, Three.js, Supabase |
-| [**Moreia**](https://github.com/rodrigoabreu970/moreia) ([jogar](https://rodrigoabreu970.github.io/moreia/)) | Jogo de arena para o browser, inspirado no género slither.io | Com apoio de IA (Claude) | JavaScript, Canvas, WebGL |
-| [**Madeira Tourist Guide**](https://github.com/rodrigoabreu970/madeira-tourist-guide) (em desenvolvimento) | Guia web para planear uma viagem à Madeira: roteiros por dia, locais, levadas e transportes, em cinco línguas | Em conjunto com o [Luís Diogo](https://github.com/luisdiogo15) e com apoio de IA (Claude) | JavaScript, HTML, CSS |
-| [**RobRun 4x3**](https://github.com/rodrigoabreu970/robrun-4x3) | Script para Windows que põe o ecrã em 4:3 ao abrir o jogo ROB RUN e repõe a resolução normal ao fechar | Com apoio de IA (Claude) | PowerShell |
+<a href="https://rodrigoabreu970.github.io/ferro/"><img src="assets/ferro.jpg" alt="Ferro: treino e nutrição, com exercícios em 3D" width="100%"></a>
+
+### Ferro
+
+Quem treina sem acompanhamento nem sempre sabe se está a executar bem um movimento. A Ferro mostra-o em 3D, com os músculos em destaque, e junta o plano, os registos e a alimentação.
+
+- 128 exercícios animados, com técnica e erros a evitar
+- Planos de treino, registo de séries, metas de nutrição e histórico
+- Funciona com conta ou só no browser, e abre sem internet depois da primeira visita
+
+**[Abrir a app](https://rodrigoabreu970.github.io/ferro/)** · [Ver o código](https://github.com/rodrigoabreu970/ferro) · JavaScript, Three.js, Supabase
+
+<details>
+<summary>Desafio técnico e funcionalidades Beta</summary>
+
+**Desafio:** animar 128 exercícios sem gravar uma animação para cada um. Cada movimento é descrito pela posição inicial e final, e a cinemática inversa calcula os braços e as pernas pelo meio.
+
+**Beta:** o treinador com IA, a criação de planos a partir de texto e a análise de refeições dependem de uma API externa que ainda não está ativa na versão pública. O resto da app funciona sem elas.
+
+</details>
+
+<br>
+
+<a href="https://corpo-3d.netlify.app"><img src="assets/corpo-3d.jpg" alt="Corpo 3D: tatuagens num corpo parecido com o teu" width="100%"></a>
+
+### Corpo 3D
+
+Uma tatuagem é difícil de imaginar no papel. Esta app coloca a imagem num corpo em 3D, que se pode rodar e ajustar até ficar parecido com o da pessoa.
+
+- Corpo inteiro ou 15 zonas em separado, com medidas em centímetros
+- Até 16 imagens coladas à pele, com posição, tamanho e rotação ajustáveis
+- 10 ambientes de luz e 12 tons de pele
+
+**[Abrir a app](https://corpo-3d.netlify.app)** · Código privado · JavaScript, Three.js, MediaPipe, Vite, Playwright
+
+<details>
+<summary>Desafio técnico e funcionalidades Beta</summary>
+
+**Desafio:** estimar as proporções do corpo a partir de fotografias sem as enviar para um servidor. As medidas são calculadas no próprio browser. O resultado é uma estimativa visual, não uma medição.
+
+**Beta:** a análise das fotografias com IA é opcional, depende de uma API externa e ainda não está aberta ao público.
+
+</details>
+
+<br>
+
+<a href="https://rodrigoabreu970.github.io/moreia/"><img src="assets/moreia.jpg" alt="Moreia: jogo de arena para o browser" width="100%"></a>
+
+### Moreia
+
+Um jogo inspirado no género slither.io, em que não basta esperar que os outros batam: também se pode morder caudas, apertar as rivais num laço e escolher mutações.
+
+- Modos livre, sobrevivência e 3 minutos
+- Editor de moreias, missões, recordes e estatísticas
+- Oito músicas originais, tocadas por um sintetizador próprio
+
+**[Jogar](https://rodrigoabreu970.github.io/moreia/)** · [Ver o código](https://github.com/rodrigoabreu970/moreia) · JavaScript, Canvas, WebGL 2, Web Audio
+
+<details>
+<summary>Desafio técnico</summary>
+
+**Desafio:** ter água, luz e sombras sem perder fluidez. O jogo desenha o fundo e os seres em Canvas e junta tudo na placa gráfica, com WebGL 2. Em máquinas lentas passa a um desenho mais simples.
+
+</details>
+
+<br>
+
+<a href="https://rodrigoabreu970.github.io/madeira-tourist-guide/"><img src="assets/madeira.jpg" alt="Madeira Tourist Guide: roteiros por dia, em cinco línguas" width="100%"></a>
+
+### Madeira Tourist Guide
+
+A informação para visitar a ilha está espalhada por muitos sites. O guia junta-a num roteiro ajustado aos dias, à zona, ao transporte e aos interesses de cada pessoa. Está em desenvolvimento, em conjunto com o [Luís Diogo](https://github.com/luisdiogo15).
+
+- Roteiro automático ou montado à mão
+- Levadas, autocarros e reservas, com ligação às fontes oficiais
+- Português, inglês, alemão, francês e polaco
+
+**[Abrir o guia](https://rodrigoabreu970.github.io/madeira-tourist-guide/)** · [Ver o código](https://github.com/rodrigoabreu970/madeira-tourist-guide) · JavaScript, HTML, CSS
+
+<details>
+<summary>Desafio técnico</summary>
+
+**Desafio:** não sugerir um local num dia em que está fechado. O gerador cruza a data de cada dia da viagem com os dias de abertura e com o acesso, com ou sem carro.
+
+</details>
+
+<br>
+
+### RobRun 4x3
+
+Script para Windows que põe o ecrã em 4:3 quando o jogo ROB RUN abre e repõe a resolução quando fecha. A mudança vale só para a sessão, por isso um reinício resolve sempre qualquer falha.
+
+[Ver o código](https://github.com/rodrigoabreu970/robrun-4x3) · PowerShell, API do Windows
 
 ## Projetos da universidade
 
-| Projeto | O que é | Cadeira e a minha parte | Tecnologias |
-|---|---|---|---|
-| **Gestão de clínica pediátrica** (repositório privado) | Aplicação web com base de dados, em grupo | Sistemas de Gestão de Bases de Dados: gestão de unidades e inserção de valores | PHP, MySQL, Docker |
-| [**SuperEDA**](https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA) | Simulador de supermercado com listas ligadas e árvores de pesquisa binária, em grupo | Estruturas de Dados e Algoritmos: leitura dos dados, inicialização, gravação e carregamento do estado | C++ |
-| [**EDA FC**](https://github.com/luisdiogo15/EDA_Cpp) | Simulador de uma época de futebol com 34 jornadas, em grupo | Estruturas de Dados e Algoritmos: simulação de jornadas e integração dos módulos | C++ |
-| [**ZigZag**](https://github.com/rodrigoabreu970/projeto-greefoot) | Jogo desenvolvido em Greenfoot | Programação Orientada por Objetos | Java, Greenfoot |
+| Projeto | A minha parte | Tecnologias |
+|---|---|---|
+| **Gestão de clínica pediátrica**<br>Aplicação web com base de dados, em grupo (código privado) | Gestão de unidades e inserção de valores | PHP, MySQL, Docker |
+| **[SuperEDA](https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA)**<br>Simulador de supermercado, em grupo | Leitura dos dados, inicialização, gravação e carregamento | C++ |
+| **[EDA FC](https://github.com/luisdiogo15/EDA_Cpp)**<br>Simulador de uma época de futebol, em grupo | Simulação de jornadas e integração dos módulos | C++ |
+| **[ZigZag](https://github.com/rodrigoabreu970/projeto-greefoot)**<br>Jogo em Greenfoot | Projeto de Programação Orientada por Objetos | Java |
 
-## Tecnologias
+## Competências técnicas
 
-**Já usei em projetos:** C++, JavaScript, HTML, CSS, PHP, MySQL, Supabase, Docker, Git
+| | |
+|---|---|
+| **Linguagens** | JavaScript, HTML, CSS, C++, Java, PHP, SQL, PowerShell |
+| **Web e gráficos** | Three.js, Canvas, WebGL |
+| **Dados** | MySQL, Supabase (PostgreSQL) |
+| **Ferramentas** | Git, GitHub, Docker, Vite |
+| **A aprofundar** | Programação orientada a objetos, integração de APIs de IA, automação |
 
-**A aprofundar:** Java e programação orientada a objetos, inteligência artificial aplicada a produtos web
+## Formação e experiência
+
+| | |
+|---|---|
+| **2025 – presente** | Licenciatura em Engenharia Informática, Universidade da Madeira |
+| **2022 – 2025** | Ensino Secundário, Ciências e Tecnologias, Liceu Jaime Moniz |
+| **Out. – nov. 2026** | Rececionista, Grupo Auto Crescente |
+| **Jun. 2024 – dez. 2026** | Estafeta, Pizza Moments |
+
+Português (língua materna) e inglês (fluente).
