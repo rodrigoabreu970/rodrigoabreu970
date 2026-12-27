@@ -39,14 +39,14 @@ Estudo Engenharia Informática na Universidade da Madeira, onde estou no 2.º an
 
 ## Competências técnicas
 
-| Área | O que já usei em projetos |
+| Área | Tecnologias |
 |---|---|
-| **Linguagens** | JavaScript, HTML, CSS, C++, Java, PHP, SQL, PowerShell |
+| **Linguagens** | Python, JavaScript, HTML, CSS, Java, C++, PHP, SQL, PowerShell |
 | **Web e gráficos** | Three.js, Canvas, WebGL |
 | **Dados** | MySQL, Supabase (PostgreSQL) |
 | **Ferramentas** | Git, GitHub, Docker, Vite |
 
-Também programo em Python. A aprofundar: programação orientada a objetos, integração de APIs de IA e automação.
+Agora estou a aprofundar 3D no browser, bases de dados, programação orientada a objetos e a integração de inteligência artificial em produtos.
 
 A formação e a experiência estão no [portefólio](https://rodrigoabreu970.github.io/#sobre).
 

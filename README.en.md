@@ -39,14 +39,14 @@ I study Computer Engineering at the University of Madeira, where I am in my seco
 
 ## Technical skills
 
-| Area | What I have used in projects |
+| Area | Technologies |
 |---|---|
-| **Languages** | JavaScript, HTML, CSS, C++, Java, PHP, SQL, PowerShell |
+| **Languages** | Python, JavaScript, HTML, CSS, Java, C++, PHP, SQL, PowerShell |
 | **Web and graphics** | Three.js, Canvas, WebGL |
 | **Data** | MySQL, Supabase (PostgreSQL) |
 | **Tools** | Git, GitHub, Docker, Vite |
 
-I also program in Python. Currently learning: object-oriented programming, AI API integration and automation.
+I am currently going deeper into 3D in the browser, databases, object-oriented programming and building AI into products.
 
 Education and experience are in the [portfolio](https://rodrigoabreu970.github.io/en/#sobre).
 
