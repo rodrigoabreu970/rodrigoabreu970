@@ -107,30 +107,34 @@ Script para Windows que põe o ecrã em 4:3 quando o jogo ROB RUN abre e repõe 
 
 ## Projetos da universidade
 
-| Projeto | A minha parte | Tecnologias |
-|---|---|---|
-| **Gestão de clínica pediátrica**<br>Aplicação web com base de dados, em grupo (código privado) | Gestão de unidades e inserção de valores | PHP, MySQL, Docker |
-| **[SuperEDA](https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA)**<br>Simulador de supermercado, em grupo | Leitura dos dados, inicialização, gravação e carregamento | C++ |
-| **[EDA FC](https://github.com/luisdiogo15/EDA_Cpp)**<br>Simulador de uma época de futebol, em grupo | Simulação de jornadas e integração dos módulos | C++ |
-| **[ZigZag](https://github.com/rodrigoabreu970/projeto-greefoot)**<br>Jogo em Greenfoot | Projeto de Programação Orientada por Objetos | Java |
+- **Gestão de clínica pediátrica** (código privado): aplicação web com base de dados, feita em grupo. Fiz a gestão de unidades e a inserção de valores.<br>PHP, MySQL, Docker
+- **[SuperEDA](https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA)**: simulador de supermercado com listas ligadas e árvores de pesquisa binária, feito em grupo. Fiquei com a leitura dos dados, a inicialização, a gravação e o carregamento.<br>C++
+- **[EDA FC](https://github.com/luisdiogo15/EDA_Cpp)**: simulador de uma época de futebol, feito em grupo. Fiquei com a simulação das jornadas e a integração dos módulos.<br>C++
+- **[ZigZag](https://github.com/rodrigoabreu970/projeto-greefoot)**: jogo em Greenfoot, para a cadeira de Programação Orientada por Objetos.<br>Java
 
 ## Competências técnicas
 
-| | |
+| Área | O que já usei em projetos |
 |---|---|
 | **Linguagens** | JavaScript, HTML, CSS, C++, Java, PHP, SQL, PowerShell |
 | **Web e gráficos** | Three.js, Canvas, WebGL |
 | **Dados** | MySQL, Supabase (PostgreSQL) |
 | **Ferramentas** | Git, GitHub, Docker, Vite |
-| **A aprofundar** | Programação orientada a objetos, integração de APIs de IA, automação |
 
-## Formação e experiência
+A aprofundar: programação orientada a objetos, integração de APIs de IA e automação.
 
-| | |
+## Formação
+
+| Período | Curso |
 |---|---|
-| **2025 – presente** | Licenciatura em Engenharia Informática, Universidade da Madeira |
-| **2022 – 2025** | Ensino Secundário, Ciências e Tecnologias, Liceu Jaime Moniz |
-| **Out. – nov. 2026** | Rececionista, Grupo Auto Crescente |
-| **Jun. 2024 – dez. 2026** | Estafeta, Pizza Moments |
+| 2025 – presente | **Licenciatura em Engenharia Informática**, Universidade da Madeira |
+| 2022 – 2025 | **Ensino Secundário, Ciências e Tecnologias**, Liceu Jaime Moniz |
 
-Português (língua materna) e inglês (fluente).
+## Experiência profissional
+
+| Período | Função |
+|---|---|
+| Out. – nov. 2026 | **Rececionista**, Grupo Auto Crescente |
+| Jun. 2024 – dez. 2026 | **Estafeta**, Pizza Moments |
+
+Línguas: português (materna) e inglês (fluente).
