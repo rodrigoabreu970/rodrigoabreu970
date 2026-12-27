@@ -46,7 +46,7 @@ I study Computer Engineering at the University of Madeira, where I am in my seco
 | **Data** | MySQL, Supabase (PostgreSQL) |
 | **Tools** | Git, GitHub, Docker, Vite |
 
-Currently learning: object-oriented programming, AI API integration and automation.
+I also program in Python. Currently learning: object-oriented programming, AI API integration and automation.
 
 Education and experience are in the [portfolio](https://rodrigoabreu970.github.io/en/#sobre).
 

@@ -46,7 +46,7 @@ Estudo Engenharia Informática na Universidade da Madeira, onde estou no 2.º an
 | **Dados** | MySQL, Supabase (PostgreSQL) |
 | **Ferramentas** | Git, GitHub, Docker, Vite |
 
-A aprofundar: programação orientada a objetos, integração de APIs de IA e automação.
+Também programo em Python. A aprofundar: programação orientada a objetos, integração de APIs de IA e automação.
 
 A formação e a experiência estão no [portefólio](https://rodrigoabreu970.github.io/#sobre).
 
