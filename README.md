@@ -5,7 +5,7 @@
 </picture>
 </a>
 
-Estudo Engenharia Informática na Universidade da Madeira, onde estou no 2.º ano. Aprendo a construir: quando uma ideia me interessa, faço uma versão que as pessoas possam abrir e usar.
+Estudo Engenharia Informática na Universidade da Madeira, onde estou no 2.º ano. Aprendo fazendo: quando uma ideia me interessa, faço uma versão que as pessoas possam abrir e usar.
 
 **[Ver o portefólio](https://rodrigoabreu970.github.io/)** · [rodrigoabreu970@gmail.com](mailto:rodrigoabreu970@gmail.com) · [English](README.en.md)
 
