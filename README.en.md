@@ -25,7 +25,7 @@ I study Computer Engineering at the University of Madeira and make digital produ
 **[Moreia](https://rodrigoabreu970.github.io/en/projects/moreia)**: a slither.io-style game where you can attack too. Three modes, mutations to choose from and eight tracks played by a synthesiser built for the game, with no audio files.<br>
 [Play](https://rodrigoabreu970.github.io/moreia/) (in Portuguese) · [Code](https://github.com/rodrigoabreu970/moreia) · JavaScript, Canvas, WebGL 2, Web Audio
 
-| More projects | |
+| More projects | What it is |
 |---|---|
 | **[Corpo 3D](https://rodrigoabreu970.github.io/en/projects/corpo-3d)** | Try a tattoo on an adjustable 3D body, with ten lighting settings. AI photo analysis is in Beta and not public yet. Three.js, MediaPipe, Vite. [Open](https://corpo-3d.netlify.app) |
 | **[Madeira Tourist Guide](https://rodrigoabreu970.github.io/en/projects/madeira-tourist-guide)** | Island itineraries in five languages, built around your days, transport and interests. In development with [Luís Diogo](https://github.com/luisdiogo15). JavaScript. [Open](https://rodrigoabreu970.github.io/madeira-tourist-guide/) · [Code](https://github.com/rodrigoabreu970/madeira-tourist-guide) |
@@ -43,11 +43,9 @@ Group projects, with the part I did.
 
 ## What I work with
 
-| | |
-|---|---|
-| **Languages** | Python, JavaScript, Java, C++, PHP, SQL, PowerShell |
-| **Interfaces and graphics** | HTML, CSS, Three.js, WebGL, Canvas, Web Audio |
-| **Data and tools** | Supabase (PostgreSQL), MySQL, Docker, Git, Vite |
+| Languages | Interfaces and graphics | Data and tools |
+|---|---|---|
+| Python, JavaScript, Java, C++, PHP, SQL, PowerShell | HTML, CSS, Three.js, WebGL, Canvas, Web Audio | Supabase (PostgreSQL), MySQL, Docker, Git, Vite |
 
 I am currently going deeper into 3D in the browser, databases, object-oriented programming and building AI into products. The portfolio [shows where I used each technology](https://rodrigoabreu970.github.io/en/#competencias).
 
