@@ -1,53 +1,54 @@
 <a href="https://rodrigoabreu970.github.io/en/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cabecalho-escuro.svg">
-  <img src="assets/cabecalho-claro.svg" alt="Rodrigo Abreu" width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-escuro-fixo.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-claro-fixo.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.webp">
+  <img src="assets/banner-claro.webp" alt="RA, Rodrigo Abreu: metal monogram over a bay between mountains" width="100%">
 </picture>
 </a>
 
-I study Computer Engineering at the University of Madeira, where I am in my second year. I learn by building: when an idea interests me, I make a version people can open and use.
+I study Computer Engineering at the University of Madeira and make digital products people can open and use: 3D apps, games and tools.
 
-**[See the portfolio](https://rodrigoabreu970.github.io/en/)** · [rodrigoabreu970@gmail.com](mailto:rodrigoabreu970@gmail.com) · [Português](README.md)
+**[Portfolio](https://rodrigoabreu970.github.io/en/)** · [LinkedIn](https://www.linkedin.com/in/rodrigoabreu970/) · [rodrigoabreu970@gmail.com](mailto:rodrigoabreu970@gmail.com) · [Português](README.md)
 
 ## Personal projects
 
-<a href="https://rodrigoabreu970.github.io/ferro/"><img src="assets/ferro-en.webp" alt="Ferro: a 3D squat with the working muscles highlighted" width="100%"></a>
+<a href="https://rodrigoabreu970.github.io/en/projects/ferro"><img src="assets/ferro-en.webp" alt="Ferro: a 3D squat with the working muscles highlighted" width="100%"></a>
 
-**Ferro** shows 128 exercises in 3D with the working muscles highlighted, and keeps the training plan, logs and nutrition together. None of the exercises is a video: inverse kinematics works out each movement from its start and end positions.
-
+**[Ferro](https://rodrigoabreu970.github.io/en/projects/ferro)**: training and nutrition, with 128 exercises in 3D. None of them is a video: inverse kinematics works out each movement from its start and end positions.<br>
 [Open the app](https://rodrigoabreu970.github.io/ferro/) (in Portuguese) · [Code](https://github.com/rodrigoabreu970/ferro) · JavaScript, Three.js, Supabase
 
 <sub>AI-powered features are in Beta: they depend on an external API that is not yet active in the public version.</sub>
 
-<a href="https://rodrigoabreu970.github.io/moreia/"><img src="assets/moreia-en.webp" alt="Moreia: a yellow eel swimming in the lagoon" width="100%"></a>
+<a href="https://rodrigoabreu970.github.io/en/projects/moreia"><img src="assets/moreia-en.webp" alt="Moreia: a yellow eel swimming in the lagoon" width="100%"></a>
 
-**Moreia** is a slither.io-style game where you can also bite tails, squeeze rivals in a loop and pick mutations. Water and light run on WebGL 2, and the music comes from a synthesiser built for the game.
-
+**[Moreia](https://rodrigoabreu970.github.io/en/projects/moreia)**: a slither.io-style game where you can attack too. Three modes, mutations to choose from and eight tracks played by a synthesiser built for the game, with no audio files.<br>
 [Play](https://rodrigoabreu970.github.io/moreia/) (in Portuguese) · [Code](https://github.com/rodrigoabreu970/moreia) · JavaScript, Canvas, WebGL 2, Web Audio
 
-### More projects
-
-- **[Corpo 3D](https://corpo-3d.netlify.app)**: try tattoos on a 3D body that adjusts to each person's measurements. AI photo analysis is in Beta and not public yet. Three.js, MediaPipe, Vite. Private code.
-- **[Madeira Tourist Guide](https://rodrigoabreu970.github.io/madeira-tourist-guide/)** ([code](https://github.com/rodrigoabreu970/madeira-tourist-guide)): builds day-by-day itineraries, in five languages, based on area, transport and interests. In development with [Luís Diogo](https://github.com/luisdiogo15). JavaScript, HTML, CSS.
-- **[RobRun 4x3](https://github.com/rodrigoabreu970/robrun-4x3)**: switches the screen to 4:3 when a game opens and restores the resolution when it closes. PowerShell, Windows API.
+| More projects | |
+|---|---|
+| **[Corpo 3D](https://rodrigoabreu970.github.io/en/projects/corpo-3d)** | Try a tattoo on an adjustable 3D body, with ten lighting settings. AI photo analysis is in Beta and not public yet. Three.js, MediaPipe, Vite. [Open](https://corpo-3d.netlify.app) |
+| **[Madeira Tourist Guide](https://rodrigoabreu970.github.io/en/projects/madeira-tourist-guide)** | Island itineraries in five languages, built around your days, transport and interests. In development with [Luís Diogo](https://github.com/luisdiogo15). JavaScript. [Open](https://rodrigoabreu970.github.io/madeira-tourist-guide/) · [Code](https://github.com/rodrigoabreu970/madeira-tourist-guide) |
+| **[RobRun 4x3](https://rodrigoabreu970.github.io/en/projects/robrun)** | Switches the screen to 4:3 when a game opens and puts everything back when it closes. PowerShell, Windows API. [Code](https://github.com/rodrigoabreu970/robrun-4x3) |
 
 ## University projects
 
-- **Paediatric clinic management**: web application with a database, built as a group. I did unit management and value entry. PHP, MySQL, Docker. Private code.
-- **[SuperEDA](https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA)**: supermarket simulator with linked lists and binary search trees, built as a group. I did data loading, initialisation, saving and restoring. C++.
-- **[EDA FC](https://github.com/luisdiogo15/EDA_Cpp)**: football season simulator, built as a group. I did the matchday simulation and the integration of the modules. C++.
+Group projects, with the part I did.
 
-## Technical skills
+| Project | What it is | My part |
+|---|---|---|
+| **Paediatric clinic management** | Web application with a database. PHP, MySQL, Docker. Private code. | Unit management and value entry |
+| **[SuperEDA](https://github.com/luisdiogo15/EDA_Projeto2_SuperEDA)** | Supermarket simulator, with linked lists and binary search trees. C++. | Data loading, initialisation, saving and restoring |
+| **[EDA FC](https://github.com/luisdiogo15/EDA_Cpp)** | Football season simulator. C++. | Matchday simulation and integration of the modules |
 
-| Area | Technologies |
+## What I work with
+
+| | |
 |---|---|
-| **Languages** | Python, JavaScript, HTML, CSS, Java, C++, PHP, SQL, PowerShell |
-| **Web and graphics** | Three.js, Canvas, WebGL |
-| **Data** | MySQL, Supabase (PostgreSQL) |
-| **Tools** | Git, GitHub, Docker, Vite |
+| **Languages** | Python, JavaScript, Java, C++, PHP, SQL, PowerShell |
+| **Interfaces and graphics** | HTML, CSS, Three.js, WebGL, Canvas, Web Audio |
+| **Data and tools** | Supabase (PostgreSQL), MySQL, Docker, Git, Vite |
 
-I am currently going deeper into 3D in the browser, databases, object-oriented programming and building AI into products.
-
-Education and experience are in the [portfolio](https://rodrigoabreu970.github.io/en/#sobre).
+I am currently going deeper into 3D in the browser, databases, object-oriented programming and building AI into products. The portfolio [shows where I used each technology](https://rodrigoabreu970.github.io/en/#competencias).
 
 <sub>Ferro anatomical model: BodyParts3D, © The Database Center for Life Science, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified.</sub>
