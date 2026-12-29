@@ -1,9 +1,7 @@
 <a href="https://rodrigoabreu970.github.io/en/">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-escuro-fixo.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-claro-fixo.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.webp">
-  <img src="assets/banner-claro.webp" alt="RA, Rodrigo Abreu: metal monogram over a bay between mountains" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ra-escuro-en.svg">
+  <img src="assets/ra-claro-en.svg" alt="RA, Rodrigo Abreu: the monogram turns from a technical drawing into metal" width="100%">
 </picture>
 </a>
 

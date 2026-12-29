@@ -1,9 +1,7 @@
 <a href="https://rodrigoabreu970.github.io/">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-escuro-fixo.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-claro-fixo.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.webp">
-  <img src="assets/banner-claro.webp" alt="RA, Rodrigo Abreu: monograma em metal sobre uma baía entre montanhas" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ra-escuro.svg">
+  <img src="assets/ra-claro.svg" alt="RA, Rodrigo Abreu: o monograma passa de desenho técnico a metal" width="100%">
 </picture>
 </a>
 
